@@ -135,6 +135,10 @@ export function makeStick({ body = 0x1c1c24, shoe = 0x5a3320, skin = 0xf4f4fb, g
     const band = mesh(cyl(0.64, 0.1, 28), 0x14101c, { parent: hats, o: 0.01 }); band.position.set(0, 0.5, 0.02);
     const peak = mesh(box(0.8, 0.04, 0.4), 0x14101c, { parent: hats, o: 0.015 }); peak.position.set(0, 0.46, 0.62); peak.rotation.x = 0.15;
     const bd = mesh(sphere(0.07), 0xffd23f, { parent: hats, o: 0.008 }); bd.position.set(0, 0.64, 0.64);
+  } else if (hat === 'mitre') {
+    const m = mesh(new THREE.ConeGeometry(0.62, 1.15, 4), hatColor, { parent: hats, o: 0.03 }); m.rotation.y = PI / 4; m.scale.set(1, 1, 0.5); m.position.set(0, 0.88, 0);
+    const band = mesh(new THREE.TorusGeometry(0.56, 0.06, 8, 32), 0xffd23f, { parent: hats, o: 0.01 }); band.rotation.x = PI / 2; band.position.y = 0.3; band.scale.set(1, 0.55, 1);
+    const cv = mesh(box(0.07, 0.5, 0.03), 0xffd23f, { parent: hats, o: 0.006 }); cv.position.set(0, 0.85, 0.34); const ch = mesh(box(0.28, 0.07, 0.03), 0xffd23f, { parent: hats, o: 0.006 }); ch.position.set(0, 0.92, 0.34);
   } else if (hat === 'laurel') {
     const r = mesh(new THREE.TorusGeometry(0.6, 0.05, 8, 40), 0x4f8a3a, { parent: hats, o: 0.012 }); r.rotation.x = PI / 2; r.position.y = 0.3;
     for (let i = 0; i < 12; i++) { const a = i / 12 * 2 * PI; const l = mesh(new THREE.ConeGeometry(0.07, 0.24, 6), 0x5aa044, { parent: hats, o: 0.008 }); l.position.set(Math.sin(a) * 0.62, 0.34, Math.cos(a) * 0.62); l.rotation.set(Math.cos(a) * 0.9, 0, -Math.sin(a) * 0.9); }
