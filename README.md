@@ -53,3 +53,12 @@ Uses the **supplied narration** (`audio/source/antikythera_narration.mp3`, untou
 
 1. `python3 tools/audio_antikythera.py` -> `audio/antikythera_mix.wav`, `src/antikythera.timing.json`, `out/antikythera_captions.srt`.
 2. `PAGE=antikythera.html AUDIO=audio/antikythera_mix.wav node tools/render.mjs out/antikythera_mechanism_short.mp4`
+
+---
+
+# The Cadaver Synod (897 AD) — YouTube Short
+1080x1920, 30 fps, 54.2 s. `out/cadaver_synod_short.mp4` + `out/cadaver_captions.srt`.
+Uses the **supplied narration** (`audio/source/cadaver_synod_narration.mp3`, untouched); word timing from its speech segments; gothic organ score + sfx cued to words.
+
+1. `python3 tools/audio_cadaver.py` -> `audio/cadaver_mix.wav`, `src/cadaver.timing.json`, `out/cadaver_captions.srt`.
+2. `PAGE=cadaver.html AUDIO=audio/cadaver_mix.wav node tools/render.mjs out/cadaver_synod_short.mp4`
