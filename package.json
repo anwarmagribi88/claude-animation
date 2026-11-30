@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/anwarmagribi88/claude-animation#readme",
   "dependencies": {
+    "hyperframes": "^0.9.107",
     "three": "^0.160.0"
   }
 }
