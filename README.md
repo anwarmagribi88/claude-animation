@@ -62,3 +62,12 @@ Uses the **supplied narration** (`audio/source/cadaver_synod_narration.mp3`, unt
 
 1. `python3 tools/audio_cadaver.py` -> `audio/cadaver_mix.wav`, `src/cadaver.timing.json`, `out/cadaver_captions.srt`.
 2. `PAGE=cadaver.html AUDIO=audio/cadaver_mix.wav node tools/render.mjs out/cadaver_synod_short.mp4`
+
+---
+
+# Stanislav Petrov — The Man Who Stopped Nuclear War (1983) — YouTube Short
+1080x1920, 30 fps, 69 s. `out/stanislav_petrov_short.mp4` + `out/petrov_captions.srt`.
+Uses the **supplied narration** (`audio/source/petrov_narration.mp3`, untouched); word timing from its speech segments; tense score that turns hopeful once the world is saved, plus sfx cued to words.
+
+1. `python3 tools/audio_petrov.py` -> `audio/petrov_mix.wav`, `src/petrov.timing.json`, `out/petrov_captions.srt`.
+2. `PAGE=petrov.html AUDIO=audio/petrov_mix.wav node tools/render.mjs out/stanislav_petrov_short.mp4`
