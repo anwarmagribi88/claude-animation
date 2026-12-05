@@ -135,6 +135,10 @@ export function makeStick({ body = 0x1c1c24, shoe = 0x5a3320, skin = 0xf4f4fb, g
     const band = mesh(cyl(0.64, 0.1, 28), 0x14101c, { parent: hats, o: 0.01 }); band.position.set(0, 0.5, 0.02);
     const peak = mesh(box(0.8, 0.04, 0.4), 0x14101c, { parent: hats, o: 0.015 }); peak.position.set(0, 0.46, 0.62); peak.rotation.x = 0.15;
     const bd = mesh(sphere(0.07), 0xffd23f, { parent: hats, o: 0.008 }); bd.position.set(0, 0.64, 0.64);
+  } else if (hat === 'beret') {
+    const b = mesh(sphere(0.62), hatColor, { parent: hats, o: 0.025 }); b.scale.set(1.15, 0.38, 1.05); b.position.set(0.12, 0.52, 0); b.rotation.z = -0.25; const st = mesh(cyl(0.05, 0.14, 8), hatColor, { parent: hats, o: 0.012 }); st.position.set(0.25, 0.75, 0);
+  } else if (hat === 'headset') {
+    const band = mesh(new THREE.TorusGeometry(0.66, 0.05, 8, 32, PI), 0x23232b, { parent: hats, o: 0.012 }); band.rotation.z = 0; band.position.y = 0.05; for (const sx of [-1, 1]) { const e = mesh(sphere(0.2), 0x3a3f4a, { parent: hats, o: 0.015 }); e.position.set(sx * 0.66, 0.05, 0); e.scale.set(0.6, 1, 1); } const mic = mesh(cyl(0.02, 0.5, 6), 0x23232b, { parent: hats, o: 0.005 }); mic.position.set(0.5, -0.25, 0.3); mic.rotation.z = 1.2; const mc = mesh(sphere(0.07), 0x23232b, { parent: hats, o: 0.008 }); mc.position.set(0.28, -0.4, 0.48);
   } else if (hat === 'mitre') {
     const m = mesh(new THREE.ConeGeometry(0.62, 1.15, 4), hatColor, { parent: hats, o: 0.03 }); m.rotation.y = PI / 4; m.scale.set(1, 1, 0.5); m.position.set(0, 0.88, 0);
     const band = mesh(new THREE.TorusGeometry(0.56, 0.06, 8, 32), 0xffd23f, { parent: hats, o: 0.01 }); band.rotation.x = PI / 2; band.position.y = 0.3; band.scale.set(1, 0.55, 1);
