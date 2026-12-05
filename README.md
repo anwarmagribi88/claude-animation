@@ -71,3 +71,12 @@ Uses the **supplied narration** (`audio/source/petrov_narration.mp3`, untouched)
 
 1. `python3 tools/audio_petrov.py` -> `audio/petrov_mix.wav`, `src/petrov.timing.json`, `out/petrov_captions.srt`.
 2. `PAGE=petrov.html AUDIO=audio/petrov_mix.wav node tools/render.mjs out/stanislav_petrov_short.mp4`
+
+---
+
+# The Ghost Army (WWII) — YouTube Short
+1080x1920, 30 fps, 68.6 s. `out/ghost_army_short.mp4` + `out/ghostarmy_captions.srt`.
+Uses the **supplied narration** (`audio/source/ghost_army_narration.mp3`, untouched); word timing from its speech segments; playful marching score + sfx (pump, radio beeps, speaker blasts, vault slam) cued to words.
+
+1. `python3 tools/audio_ghostarmy.py` -> `audio/ghostarmy_mix.wav`, `src/ghostarmy.timing.json`, `out/ghostarmy_captions.srt`.
+2. `PAGE=ghostarmy.html AUDIO=audio/ghostarmy_mix.wav node tools/render.mjs out/ghost_army_short.mp4`
